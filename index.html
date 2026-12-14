@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Büşra Şenkul ile işletmeniz için modern, mobil uyumlu web siteleri ve QR menüler.">
+  <meta name="theme-color" content="#0f172a">
+  <title>Büşra Şenkul | Web Tasarım & Yazılım Çözümleri</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+    html { scroll-behavior: smooth; }
+    body { background: #0f172a; color: #f8fafc; line-height: 1.6; }
+    header { background: rgba(15, 23, 42, .96); padding: 1.2rem 5%; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #1e293b; position: sticky; top: 0; z-index: 10; }
+    .logo { font-size: 1.3rem; font-weight: 700; color: #38bdf8; letter-spacing: .5px; text-decoration: none; }
+    nav { display: flex; gap: 1.4rem; }
+    nav a { color: #cbd5e1; text-decoration: none; font-size: .95rem; transition: color .2s; }
+    nav a:hover, nav a:focus-visible { color: #38bdf8; }
+    .hero { text-align: center; padding: 90px 20px; max-width: 900px; margin: auto; }
+    .badge { background: #1e293b; color: #38bdf8; padding: 6px 16px; border-radius: 20px; font-size: .85rem; font-weight: 600; display: inline-block; margin-bottom: 20px; border: 1px solid #334155; }
+    .hero h1 { font-size: clamp(2rem, 5vw, 2.8rem); margin-bottom: 20px; line-height: 1.2; }
+    .hero h1 span { color: #38bdf8; }
+    .hero p { color: #94a3b8; font-size: 1.1rem; margin: 0 auto 35px; max-width: 760px; }
+    .btn-primary { background: #22c55e; color: #fff; padding: 14px 32px; border-radius: 8px; text-decoration: none; font-weight: 700; font-size: 1rem; display: inline-block; transition: transform .2s, background .2s; }
+    .btn-primary:hover { background: #16a34a; transform: translateY(-2px); }
+    .section { padding: 60px 5%; max-width: 1100px; margin: auto; scroll-margin-top: 85px; }
+    .section-title { text-align: center; font-size: 2rem; margin-bottom: 45px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr)); gap: 25px; }
+    .card { background: #1e293b; padding: 30px; border-radius: 12px; border: 1px solid #334155; transition: border-color .2s; }
+    .card:hover { border-color: #38bdf8; }
+    .card h3 { color: #38bdf8; margin-bottom: 12px; font-size: 1.25rem; }
+    .card p { color: #cbd5e1; font-size: .95rem; }
+    .price { font-size: 1.6rem; font-weight: 700; color: #22c55e; margin: 15px 0; }
+    .card ul { list-style: none; margin-top: 15px; color: #94a3b8; font-size: .9rem; }
+    .card ul li { margin-bottom: 8px; }
+    .card ul li::before { content: '✓ '; color: #22c55e; font-weight: 700; }
+    .demo-box { background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%); border: 1px solid #38bdf8; border-radius: 12px; padding: 35px; text-align: center; }
+    .demo-box p { color: #94a3b8; margin-top: 10px; }
+    .btn-outline { display: inline-block; margin-top: 20px; padding: 10px 24px; border: 1px solid #38bdf8; color: #38bdf8; text-decoration: none; border-radius: 6px; font-weight: 600; transition: background .2s, color .2s; }
+    .btn-outline:hover { background: #38bdf8; color: #0f172a; }
+    footer { text-align: center; padding: 40px 20px; border-top: 1px solid #1e293b; color: #94a3b8; font-size: .9rem; margin-top: 50px; }
+    footer a { color: #38bdf8; text-decoration: none; }
+    a:focus-visible { outline: 2px solid #f8fafc; outline-offset: 4px; }
+    @media (max-width: 600px) { header { padding: 1rem 5%; } nav { gap: .75rem; } nav a { font-size: .8rem; } .hero { padding: 70px 20px; } .section-title { font-size: 1.7rem; } }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition-duration: .01ms !important; } }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="logo" href="#anasayfa">Büşra Şenkul.dev</a>
+    <nav aria-label="Ana menü">
+      <a href="#hizmetler">Hizmetler</a>
+      <a href="#ornekler">Örnek Çalışmalar</a>
+      <a href="#paketler">Fiyatlar</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="anasayfa">
+      <div class="badge">Web Tasarım & Kodlama Öğrencisi | Freelance Geliştirici</div>
+      <h1>İşletmenizi Dijitale Taşıyan <span>Modern Web Siteleri</span> Tasarlıyorum</h1>
+      <p>Karmaşık ve pahalı ajans süreçleri yerine; işletmenize özel, hızlı açılan, mobil uyumlu web siteleri ve QR menü sistemleri hazırlıyorum.</p>
+      <a href="https://wa.me/905308120522" class="btn-primary" target="_blank" rel="noopener noreferrer">WhatsApp'tan Hemen Bilgi Al</a>
+    </section>
+
+    <section class="section" id="hizmetler">
+      <h2 class="section-title">Neler Yapıyorum?</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Kurumsal Web Sitesi</h3>
+          <p>İşletmenizin hizmetlerini, iletişim bilgilerini ve konumunu müşterilerinize şık ve anlaşılır şekilde sunan modern web siteleri.</p>
+        </article>
+        <article class="card">
+          <h3>Kafe & Restoran QR Menü</h3>
+          <p>Müşterilerinizin telefonlarından kolayca açabileceği, güncellenebilir ve hızlı dijital menüler.</p>
+        </article>
+        <article class="card">
+          <h3>Google Haritalar & Mobil Uyumluluk</h3>
+          <p>İşletmenizin çevrimiçi görünürlüğünü destekleyen harita kaydı ve mobil uyum düzenlemeleri.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="ornekler">
+      <h2 class="section-title">Örnek Çalışmalar</h2>
+      <div class="demo-box">
+        <h3>İşletmeniz için size özel web tasarımı</h3>
+        <p>Mobil uyumlu tanıtım sitesi, menü veya işletmenize özel dijital çözümler hakkında konuşalım.</p>
+        <a href="https://wa.me/905308120522" class="btn-outline" target="_blank" rel="noopener noreferrer">Projenizi Konuşalım →</a>
+      </div>
+    </section>
+
+    <section class="section" id="paketler">
+      <h2 class="section-title">Hizmet Paketleri</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Başlangıç (Tek Sayfa / QR Menü)</h3>
+          <div class="price">1.500 TL</div>
+          <ul>
+            <li>Tek sayfa modern tasarım</li>
+            <li>Mobil uyumlu görünüm</li>
+            <li>Tek tıkla WhatsApp & konum</li>
+            <li>Hızlı teslim</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>Standart İşletme Sitesi</h3>
+          <div class="price">3.000 TL</div>
+          <ul>
+            <li>3-4 sayfalık kurumsal yapı</li>
+            <li>Fotoğraf galerisi & hizmetler</li>
+            <li>Google Haritalar desteği</li>
+            <li>İhtiyaca göre teslim planı</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer id="iletisim">
+    <p>© 2026 Büşra Şenkul - Web Tasarım & Kodlama Çözümleri | Kırıkkale & Tüm Türkiye</p>
+    <p><a href="https://wa.me/905308120522" target="_blank" rel="noopener noreferrer">WhatsApp: 0530 812 05 22</a></p>
+  </footer>
+</body>
+</html>
